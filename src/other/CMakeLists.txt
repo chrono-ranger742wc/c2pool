@@ -1,7 +1,7 @@
 project(other)
 
-set(HEADER_FILES other.h console.h)
-set(SOURCE_FILES converter.cpp other.cpp console.cpp)
+set(HEADER_FILES other.h)
+set(SOURCE_FILES converter.cpp other.cpp)
 
 
 set(Boost_USE_STATIC_LIBS ON)
