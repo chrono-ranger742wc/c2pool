@@ -156,7 +156,6 @@ namespace c2pool::shares
         return result;
     }
 
-
     BaseShare::BaseShare(int VERSION, shared_ptr<Network> _net, tuple<string, string> _peer_addr, UniValue _contents) : SHARE_VERSION(VERSION), net(_net), peer_addr(_peer_addr), contents(_contents)
     {
         contents_load(contents);
