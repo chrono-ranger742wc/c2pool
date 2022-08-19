@@ -787,6 +787,7 @@ share_type = ComposedType([
 
 share = share_type.unpack(raw_share.contents)
 print(share.min_header.version)
+print('Nonce = {0}'.format(share.min_header.nonce))
 print(share)
 
 # Share construct
